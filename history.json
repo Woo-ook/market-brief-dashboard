@@ -2325,5 +2325,18 @@
     "fear_buy": 30,
     "mania_reduce": 28,
     "final_timing": "특별한 기회 없음"
+  },
+  {
+    "run_date": "2026-12-09 07:21",
+    "final_label": "Risk-Off",
+    "risk": 31,
+    "overheating": 20,
+    "breadth": 58,
+    "fx_stress": 0,
+    "stability": 72,
+    "entry": 9,
+    "fear_buy": 32,
+    "mania_reduce": 28,
+    "final_timing": "관망 / 선별 접근"
   }
 ]
