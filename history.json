@@ -2377,5 +2377,18 @@
     "fear_buy": 20,
     "mania_reduce": 32,
     "final_timing": "관망 / 선별 접근"
+  },
+  {
+    "run_date": "2026-12-11 07:21",
+    "final_label": "Risk-Off",
+    "risk": 31,
+    "overheating": 20,
+    "breadth": 48,
+    "fx_stress": 15,
+    "stability": 72,
+    "entry": 4,
+    "fear_buy": 27,
+    "mania_reduce": 32,
+    "final_timing": "관망 / 선별 접근"
   }
 ]
