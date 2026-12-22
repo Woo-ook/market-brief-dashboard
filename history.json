@@ -2572,5 +2572,18 @@
     "fear_buy": 13,
     "mania_reduce": 31,
     "final_timing": "관망 / 선별 접근"
+  },
+  {
+    "run_date": "2026-12-22 18:07",
+    "final_label": "Risk-On 쏠림장",
+    "risk": 91,
+    "overheating": 5,
+    "breadth": 12,
+    "fx_stress": 0,
+    "stability": 100,
+    "entry": 62,
+    "fear_buy": 18,
+    "mania_reduce": 37,
+    "final_timing": "관망 / 선별 접근"
   }
 ]
