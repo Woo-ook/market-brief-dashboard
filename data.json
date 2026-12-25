@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-25 18:06 KST",
-  "session": "오후 브리핑",
+  "generated_at": "2026-12-26 07:21 KST",
+  "session": "오전 브리핑",
   "regime": {
-    "final_label": "Risk-On",
-    "action_label": "분할 접근 가능",
-    "headline": "Risk-On: 분할 접근 가능",
-    "one_liner": "신용·변동성 안정도와 주요 지수 추세가 함께 우호적인 장입니다.",
-    "core_question": "오늘 한국장의 위험선호가 오늘 밤 미국장으로 확산될 수 있을까?",
+    "final_label": "Risk-On 쏠림장",
+    "action_label": "주도주 쏠림 확인 후 선별 접근",
+    "headline": "Risk-On 쏠림장: 주도주 쏠림 확인 후 선별 접근",
+    "one_liner": "위험선호는 유지되지만 상승이 일부 업종·대형주에 집중된 장입니다.",
+    "core_question": "간밤 미국 반도체·기술주 흐름이 오늘 한국장의 반도체·대형주 쏠림을 더 키울까, 아니면 과열을 식힐까?",
     "beginner_translation": "시장의 큰 분위기는 우호적입니다. 다만 이미 많이 오른 종목은 나눠서 접근하는 편이 안전합니다.",
     "key_drivers": [
       "VIX 14.8: 주식 변동성 안정",
@@ -17,18 +17,18 @@
       "미국 10Y-Fed Funds 금리차 0.88%p: 경기 시계 정상권"
     ],
     "risks": [
-      "뚜렷한 단기 위험 신호는 제한적"
+      "주도주 쏠림 점수 90/100: 강한 쏠림장"
     ],
     "scores": {
       "risk": 91,
       "overheating": 5,
-      "breadth": 50,
+      "breadth": 22,
       "fx_stress": 0,
       "stability": 100,
-      "entry": 74,
-      "fear_buy": 13,
-      "mania_reduce": 18,
-      "final_timing": "특별한 기회 없음"
+      "entry": 65,
+      "fear_buy": 17,
+      "mania_reduce": 39,
+      "final_timing": "관망 / 선별 접근"
     }
   },
   "indicators": [
@@ -5747,9 +5747,9 @@
     {
       "name": "원/달러 환율",
       "category": "환율",
-      "value_text": "1,333.81원",
+      "value_text": "1,332.78원",
       "date": "2026-12-25",
-      "change_text": "-2.44원 / -0.18% vs 전일",
+      "change_text": "-3.47원 / -0.26% vs 전일",
       "state": "낮은 환율 / 우호적",
       "signal_level": 1,
       "comment": "선호 환율대인 1,400원보다 낮습니다. 달러 환전 관점에서는 상대적으로 유리한 구간일 수 있습니다.",
@@ -6261,7 +6261,7 @@
             1331.51,
             1336.33,
             1336.25,
-            1333.81
+            1332.78
           ]
         }
       }
@@ -6789,12 +6789,12 @@
     {
       "name": "USD/CNH",
       "category": "환율",
-      "value_text": "6.68",
+      "value_text": "6.67",
       "date": "2026-12-25",
-      "change_text": "-0.02 / -0.36% vs 전일",
-      "state": "중립",
+      "change_text": "-0.03 / -0.51% vs 전일",
+      "state": "위안화 강세",
       "signal_level": 0,
-      "comment": "USD/CNH의 일간 변화는 제한적입니다.",
+      "comment": "USD/CNH가 하락했습니다. 아시아 통화 압력은 완화되는 방향입니다.",
       "mdd_line": "",
       "source": "FinanceDataReader:USD/CNY",
       "ok": true,
@@ -7303,7 +7303,7 @@
             6.71,
             6.71,
             6.71,
-            6.68
+            6.67
           ]
         }
       }
